@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#062E35">
+    <meta name="description"
+          content="Explore water conservation with JalWise.">
+    <title>JalWise | Every Drop Matters</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">💧 JalWise.</a>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#impact">Impact</a>
+    </nav>
+
+    <div class="language-selector">
+        <span aria-hidden="true">🌐</span>
+        <div id="google_translate_element"></div>
+    </div>
+    
+</header>
+
+<main>
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <span class="eyebrow">
+                THE FUTURE IS IN EVERY DROP
+            </span>
+
+            <h1>Save Water.<br>
+                <span>Save Tomorrow.</span>
+            </h1>
+
+            <p>
+                Discover the power of small actions
+                and build a water-conscious future.
+            </p>
+
+            <a href="#explore" class="primary-btn">
+                Start Exploring →
+            </a>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+            <div class="water-drop">💧</div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+        </div>
+
+    </section>
+
+    <section id="explore" class="explore">
+
+        <div class="section-heading">
+            <span class="eyebrow">DISCOVER & INTERACT</span>
+            <h2>Explore Your Impact</h2>
+            <p>Learn, calculate and make a difference.</p>
+        </div>
+
+        <div class="bento-grid">
+
+            <button class="feature-card large"
+                    data-feature="calculator">
+                <span class="feature-icon">🧮</span>
+                <h3>Water Calculator</h3>
+                <p>Calculate your daily water consumption.</p>
+                <span class="card-link">Calculate now →</span>
+            </button>
+
+            <button class="feature-card"
+                    data-feature="quiz">
+                <span class="feature-icon">🧠</span>
+                <h3>Knowledge Quiz</h3>
+                <p>Challenge your understanding.</p>
+                <span class="card-link">Take quiz →</span>
+            </button>
+
+            <button class="feature-card"
+                    data-feature="tracker">
+                <span class="feature-icon">📊</span>
+                <h3>Saving Tracker</h3>
+                <p>Track your water-saving journey.</p>
+                <span class="card-link">Track progress →</span>
+            </button>
+
+            <button class="feature-card"
+                    data-feature="solutions">
+                <span class="feature-icon">🌱</span>
+                <h3>Explore Solutions</h3>
+                <p>Discover practical conservation methods.</p>
+                <span class="card-link">Discover →</span>
+            </button>
+
+            <button class="feature-card"
+                    data-feature="cycle">
+                <span class="feature-icon">🌧️</span>
+                <h3>Water Cycle</h3>
+                <p>Explore the journey of water.</p>
+                <span class="card-link">Visualize →</span>
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="impact" class="impact">
+
+        <span class="eyebrow">EVERY ACTION COUNTS</span>
+        <h2>Small Steps. Big Impact.</h2>
+
+        <div class="stats-grid">
+
+            <article class="stat-card">
+                <strong>71%</strong>
+                <p>Earth's surface covered by water</p>
+            </article>
+
+            <article class="stat-card">
+                <strong>~2.5%</strong>
+                <p>Earth's water that is freshwater</p>
+            </article>
+
+            <article class="stat-card">
+                <strong id="saved-water">0 L</strong>
+                <p>Your recorded water savings</p>
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<dialog id="feature-modal"
+        aria-labelledby="modal-title">
+
+    <div class="modal-header">
+        <h2 id="modal-title">Explore</h2>
+
+        <button id="close-modal"
+                aria-label="Close dialog">✕</button>
+    </div>
+
+    <div id="modal-content"></div>
+
+</dialog>
+
+<footer>
+    <h3>💧 JalWise.</h3>
+    <p>Every Drop Matters.</p>
+    <p>Designed by Sahil Kumar</p>
+</footer>
+
+
+    <script>
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+            pageLanguage: 'en',
+            autoDisplay: false,
+            layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+        }, 'google_translate_element');
+    }
+    </script>
+
+    <script
+        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+        async>
+    </script>
+    
+</body>
+</html>
